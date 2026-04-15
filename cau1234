@@ -1,0 +1,31 @@
+void main() {
+  print("cau 1");
+  String tenDuAn = "Quan ly noi that";
+  int soLuong = 100;
+  double giaChuan = 500.0;
+  bool conHang = true;
+  print(tenDuAn);
+  print(soLuong);
+  print(giaChuan);
+  print(conHang);
+
+  print("\ncau 2");
+  List<String> danhMuc = ["Ban", "Ghe", "Tu"];
+  Map<String, String> cauHinh = {"chatLieu": "Go", "mauSac": "Nau"};
+  print(danhMuc);
+  print(cauHinh);
+
+  print("\ncau 3");
+  print("Hien thi dang hang:");
+  print("${danhMuc[0]} | ${danhMuc[1]} | ${danhMuc[2]}");
+
+  print("\ncau 4");
+  var listProducts = [
+    {'id': 1, 'name': 'Ban go tu nhien'},
+    {'id': 2, 'name': 'Ghe xoay hoc sinh'},
+    {'id': 3, 'name': 'Tu sat van phong'}
+  ];
+  for (var item in listProducts) {
+    print("ID: ${item['id']} - Ten: ${item['name']}");
+  }
+}
